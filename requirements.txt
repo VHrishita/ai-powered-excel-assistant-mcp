@@ -1,0 +1,9 @@
+# Python dependencies for the Excel AI Assistant
+# Recommended Python version: 3.11
+
+ollama==0.6.4
+mcp==2.3.0
+
+# The Excel MCP server is launched separately through uvx:
+# uvx --python 3.11 --from xlsx-tools-mcp xlsx-tools-mcp
+# Install uv from: https://docs.astral.sh/uv/

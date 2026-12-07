@@ -1,0 +1,40 @@
+Basic queries
+
+1. How many students are there?
+2. List all student names.
+3. Show all male students.
+4. Show all female students.
+6. What are the column names in the workbook?
+
+Filtering queries
+
+7. Find students who scored above 90 in Python.
+8. Show students who scored below 80 in Mathematics.
+9. Find students who scored exactly 90 in Biology.
+10. List students whose Science marks are greater than 85.
+11. Find female students who scored above 90 in Python.
+12. Find male students who scored above 85 in Biology.
+
+Aggregation queries
+
+13. Find the average marks in Science.
+14. Find the average marks in Mathematics.
+15. Find the average marks in Biology.
+16. Find the average marks in Python.
+17. Calculate the total marks scored by each student across all four subjects.
+18. Find the average of all four subjects individually.
+19. Find the top 3 female students based on Python marks.
+
+Ranking queries
+
+20. Who scored the highest in Science?
+21. Who scored the lowest in Python?
+22. Show the top 3 students in Mathematics.
+23. Show the top 5 students in Python.
+
+Grouping queries
+
+24. Count the number of students in each gender.
+25. Find the average Python marks for male and female students separately.
+26. Calculate the average Science marks for each gender.
+27. Find the highest Mathematics mark for each gender.
