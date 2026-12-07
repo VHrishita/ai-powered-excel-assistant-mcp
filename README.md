@@ -76,8 +76,6 @@ ai-powered-excel-assistant-mcp/
 
 The project uses synthetic student data for demonstration and testing. The cleaned sample workbook is included in the project. The application configuration also expects `student_data.xlsx`; make sure this workbook is present in the `data/` directory before running the application.
 
-Do not replace the synthetic sample data with real student, employee, customer, or confidential company data when publishing the repository.
-
 ## Workbook Requirements
 
 The current application configuration expects:
@@ -93,8 +91,6 @@ The current application configuration expects:
   - `biology_marks`
   - `python_marks`
   - `all_students`
-
-The workbook configuration and data range are currently fixed in `excel_agent.py`. If you use a workbook with a different worksheet, range, or column names, update the corresponding configuration and system prompt.
 
 ## Prerequisites
 
@@ -230,15 +226,6 @@ The Excel MCP package is installed and executed through `uvx`; it is not install
 - The completeness fallback checks whether returned student names appear in the model answer. It is a presence check, not a complete verification of output ordering.
 - The ranking candidate retrieval uses a fixed `max_rows=20`, matching the original 20-student test dataset. Adjust this deliberately if the dataset size changes.
 - The application is a local command-line prototype and does not currently provide a web interface.
-
-## Privacy and Security
-
-- The included student dataset is synthetic and intended for demonstration.
-- Do not commit real student, employee, customer, or company workbooks.
-- Do not commit virtual environments, local caches, or logs containing private information.
-- Do not expose API keys, passwords, or other secrets in source code or screenshots.
-- Review screenshots and terminal output before publishing.
-- Check internship and organizational intellectual-property and confidentiality requirements before making the repository public.
 
 ## Acknowledgements
 
